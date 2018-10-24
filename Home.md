@@ -1,4 +1,9 @@
-License Plate Recognition Using Deep-Learning 
+# License Plate Recognition Using Deep-Learning 
+### Group Members:
+* Mert Sert
+* Bengisu Şeyma Aydoğdu
+* Mert Yumuşak
+* Rüştü Kaan Varlı
 
 ###  Project Description
 
