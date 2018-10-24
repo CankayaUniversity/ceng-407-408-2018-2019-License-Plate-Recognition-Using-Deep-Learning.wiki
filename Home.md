@@ -14,8 +14,7 @@ Comparison of plate recognition systems using image processing algorithms and us
 
 ### This wiki page includes:
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1Ffa1HwMdCqMHdenra2ThH0o4HozWeRREr93mRPA_vV0/edit#gid=0)
-* [Literature Review]
-(https://www.google.com)
+* [Literature Review](www.google.com)
 ### Projects and Software
 
 ### Datasets
