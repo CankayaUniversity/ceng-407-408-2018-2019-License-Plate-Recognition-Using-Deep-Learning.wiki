@@ -11,6 +11,10 @@ Comparison of plate recognition systems using image processing algorithms and us
 
 ### This wiki page includes:
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1Ffa1HwMdCqMHdenra2ThH0o4HozWeRREr93mRPA_vV0/edit#gid=0)
+### Projects and Software
+
+### Datasets
+
 
 ### Publications
 1. LeCun, Y., Bengio, Y., & Hinton G. (2015). Deep learning. Nature International Journal of Science. 521(7553), 436-444.
