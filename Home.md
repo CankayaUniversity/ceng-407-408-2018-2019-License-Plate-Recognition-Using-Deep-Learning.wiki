@@ -14,41 +14,40 @@ Comparison of plate recognition systems using image processing algorithms and us
 
 ### Publications
 1. LeCun, Y., Bengio, Y., & Hinton G. (2015). Deep learning. Nature International Journal of Science. 521(7553), 436-444.
-1. https://www.evl.uic.edu/creativecoding/courses/cs523/slides/week3/DeepLearning_LeCun.pdf
+ https://www.evl.uic.edu/creativecoding/courses/cs523/slides/week3/DeepLearning_LeCun.pdf
 
 1. Sermanet, P., Chintala, S., & LeCun, Y. (2012). Convolutional Neural Networks Applied to House Numbers Digit Classification. arXiv:1204.3968.
-1. http://yann.lecun.com/exdb/publis/pdf/sermanet-icpr-12.pdf
+ http://yann.lecun.com/exdb/publis/pdf/sermanet-icpr-12.pdf
 
 1. Mnih, V., Kavukcuoglu, K., Silver, D., Graves, A., Antonoglou, I., Wierstra, D., & Riedmiller, M. (2013).Playing Atari with Deep Reinforcement Learning. arXiv:1312.5602.
-1. https://arxiv.org/pdf/1312.5602.pdf)
+ https://arxiv.org/pdf/1312.5602.pdf)
 
 1. Wang, N., Yeung, G. Y., Learning a Deep Compact Image Representation for Visual Tracking (2013). Advances in Neural Information Processing Systems 26 (NIPS 2013).
-1. http://winsty.net/papers/dlt.pdf
+ http://winsty.net/papers/dlt.pdf
 
 1. Selmi, Z., Halima. M. B., Alimi, A. M., (2017). Deep Learning System for Automatic License Plate Detection and Recognition. 14th IAPR International Conference on Document Analysis and Recognition.
-1. https://www.researchgate.net/publication/322779765_Deep_Learning_System_for_Automatic_License_Plate_Detection_and_Recognition
+ https://www.researchgate.net/publication/322779765_Deep_Learning_System_for_Automatic_License_Plate_Detection_and_Recognition
 
 1. Arsenovic, M., Sladojevic, S., Anderla, A., Stefanovic, D. (2017). Deep Learning Driven Plates Recognition System. XVII International Scientific Conference on Industrial Systems (IS'17).
-1. https://www.researchgate.net/publication/320911914_Deep_Learning_Driven_Plates_Recognition_System
+ https://www.researchgate.net/publication/320911914_Deep_Learning_Driven_Plates_Recognition_System
 
 1. Polishetty, R., Roopaei, M., & Rad, P. (2016, December). A next-generation secure cloud-based deep learning license plate recognition for smart cities. In Machine Learning and Applications (ICMLA), 2016 15th IEEE International Conference on (pp. 286-293). IEEE.
-1. https://www.computer.org/csdl/proceedings/icmla/2016/6167/00/07838158.pdf
+ https://www.computer.org/csdl/proceedings/icmla/2016/6167/00/07838158.pdf
 
 1. Puarungroj, W., Boonsirisumpun, N. (2018). Thai License Plate Recognition Based on Deep Learning. Procedia Computer Science, 135, 214-221.
-1. https://www.sciencedirect.com/science/article/pii/S1877050918314571
+ https://www.sciencedirect.com/science/article/pii/S1877050918314571
 
 1. Alata, M., Al-Shabi, M. (2006). TEXT DETECTION AND CHARACTERRECOGNITION USING FUZZY IMAGE PROCESSIN. Journal of Electrical Engineering, 57(5), 258–267.
-1. https://www.researchgate.net/publication/250802079_Text_detection_and_character_recognition_using_fuzzy_image_processing
+ https://www.researchgate.net/publication/250802079_Text_detection_and_character_recognition_using_fuzzy_image_processing
 
 1. Deshmukh, A., Meshram, R., Kendre, S., Shah, K. (2014). Handwritten Devanagari Character Recognition. International Journal of Engineering Research & Technology (IJERT), 3(4), 842.
-1. https://www.researchgate.net/publication/275641623_Handwritten_Devanagari_Character_Recognition
+ https://www.researchgate.net/publication/275641623_Handwritten_Devanagari_Character_Recognition
 
 1. Ben-Ari, M., Mondada, F. (2018). Image Processing. Elements of Robotics.
-1. https://www.researchgate.net/publication/320674832_Image_Processing
+ https://www.researchgate.net/publication/320674832_Image_Processing
 
 1. Wang, Z. (2012). The Applications of Deep Learning on Traffic Identification.
-1. covert.io 1097‐1105
-1. http://www.covert.io/research-papers/deep-learning-security/Applications%20of%20Deep%20Learning%20On%20Traffic%20Identification.pdf
+ http://www.covert.io/research-papers/deep-learning-security/Applications%20of%20Deep%20Learning%20On%20Traffic%20Identification.pdf
 
 1. Nagare, A. P. (2011). License plate character recognition system using neural network. International Journal of Computer Applications, 25(10), 36-39.
 
