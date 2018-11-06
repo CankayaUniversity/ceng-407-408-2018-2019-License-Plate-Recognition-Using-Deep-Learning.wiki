@@ -68,7 +68,7 @@ Comparison of plate recognition systems using image processing algorithms and us
 1. Masood, S. Z., Shu, G., Dehghan, A., & Ortiz, E. G. (2017). License plate detection and recognition using deeply learned convolutional neural networks. arXiv preprint arXiv:1703.07330.
 
 
-## # License Plate Recognition Using Deep Learning
+## License Plate Recognition Using Deep Learning
 ### 6.11.2018, version 0.1
 
 ### Abstract
