@@ -69,6 +69,7 @@ Comparison of plate recognition systems using image processing algorithms and us
 
 
 ## License Plate Recognition Using Deep Learning
+Literature Review
 ### 6.11.2018, version 0.1
 
 ### Abstract
