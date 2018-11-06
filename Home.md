@@ -70,7 +70,7 @@ Comparison of plate recognition systems using image processing algorithms and us
 
 ## License Plate Recognition Using Deep Learning
 Literature Review
-### 6.11.2018, version 0.1
+6.11.2018, version 0.1
 
 ### Abstract
 Automatic License Plate Recognition (ALPR) used in various areas such as security, monitoring and gathering vehicle’s data. This is a literature review that searches previous works about license plate recognition using image processing methods and license plate recognition using deep machine learning methods. This literature review aims to inform about differences between these methods and their efficiency. Our vision is to prove that deep machine learning methods is way more accurate and efficient compared to image processed license plate recognition. Therefore, our project name is “License Plate Recognition Using Deep Learning”.
