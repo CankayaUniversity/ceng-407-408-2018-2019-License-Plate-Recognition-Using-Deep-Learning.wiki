@@ -39,7 +39,7 @@ License plate recognition has many application areas. It is most commonly used i
 <tr><td>Stakeholders</td><td>Any person who has contribution in the project</td></tr>
 <tr><td>Data of Vehicles</td><td>Vehicles images and plate numbers</td></tr>
 <tr><td>Data of Character</td><td>Character images</td></tr>
-<tr><td>End User</td><td>Person who receive plate number/td></tr>
+<tr><td>End User</td><td>Person who receive plate number</td></tr>
 <tr><td>PR</td><td>Plate recognition</td></tr>
 </table>
 
