@@ -33,14 +33,14 @@ This document describes the License Plate Recognition with Deep Learning. Curren
 The goal of this project is comparing license plate recognition with image processing and license plate recognition with deep learning.  Proving that deep learning has higher accuracy rate than image processing. Image processing is the oldest form of character recognition. Deep learning has become a popular term recently. Deep learning can work with different angles, backgrounds. It can also automatically learns changing the lighting, flipping the image. It has neural networks, so it is better in detecting specific objects in complicated images, videos. Deep learning can be applied to many image processing problems like license plates recognition, hand writing recognition, human faces detection. 
 License plate recognition has many application areas. It is most commonly used in traffic monitoring. There are cameras almost in every road, street, cross road… They are monitoring us 7/24. They can detect violation of traffic rules. For example, vehicles with high speed, red light violations, vehicles driving on bus line. They are also used in automated systems like KGS. They can even detect stolen cars. All systems use almost the same principle. When sensors capture a violation, cameras take picture of the vehicle. Find the location of the plate in the picture, the after necessary read the license plate numbers. Driver can be found with license plate number. 
 
-## 1.3 Glosssay
+## 1.3 Glossary
 <table>
 <tr><td><b>Term</b></td><td><b>Definition</b></td></tr>
 <tr><td>Stakeholders</td><td>Any person who has contribution in the project</td></tr>
 <tr><td>Data of Vehicles</td><td>Vehicles images and plate numbers</td></tr>
 <tr><td>Data of Character</td><td>Character images</td></tr>
 <tr><td>End User</td><td>Person who receive plate number/td></tr>
-<tr><td>PL</td><td>Plate recognition</td></tr>
+<tr><td>PR</td><td>Plate recognition</td></tr>
 </table>
 
 ## 1.4 Overview of the Document
