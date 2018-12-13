@@ -76,3 +76,9 @@ Priority: Medium.
 
 ## 2.3 Activity Diagram 
 ![](https://puu.sh/Ch6kJ/ae683273dd.png)
+
+
+
+
+# 4. USER INTERFACE DESIGN 
+![](https://puu.sh/Ch81g/4c4546daab.png)
