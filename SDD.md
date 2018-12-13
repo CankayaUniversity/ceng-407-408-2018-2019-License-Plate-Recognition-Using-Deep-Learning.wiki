@@ -47,45 +47,43 @@ Section 4 is Interface Design. In this section, we have shown the user interface
 Plate recognition systems are widely used in the world to produce common solutions in the field of traffic and security. These common systems bring complexity. Today's technologies are costing plate recognition systems. For example, when we want to install a plate recognition system in a city, the equipment power and equipment need to be used is increasing. This situation increases the cost greatly. At the same time, plate recognition systems, safety and traffic management in terms of accuracy must be high in terms of systems. Because each unreadable plate greatly increases the security risk and traffic complexity. This project started in one of the most important reasons for not being used in deep learning techniques available in Turkey and license plate recognition system is not created a data set consisting of Turkish plates.
 
 #  2. ARCHITECTURE DESIGN 
+
+
+
+
+
+
+
+
+
+
 ## 2.1 License Plate Recognition Using Deep Learning Design Approach
 
 
 ## 2.2 Architecture Design 
 ###  2.2.1 Upload Dataset
 Summary: This system is used by end user. End user can upload can any picture according to his or her choice by clicking upload picture button.
-
 Actor: End User
-
 Precondition: End user must run the program.
-
 Basic Sequence:
-
 User can open the program.
 User can click the “Upload Picture” button.
 User can choose any picture from his/her documents to upload.
 Exception: None
-
 Post Conditions: None
-
 Priority: Low
 
 ### 2.2.2 Show results
 Summary: End user can compare the results of image procesing and deep learning by clicking “Test” button.
-
 Actor: End User
-
 Precondition: End user must upload a picture and must click to “Test” button.
-
 Basic Sequence:
-
 End user can view the character analysis.
 End user can click “Test” button to view the results of image processing and dep learning.
 End user can view character analysis based on OCR and CNN.
 End user can determine the best algorithm by comparing the results.
 Exception: None.
-
 Post Conditions: None.
-
 Priority: Medium.
 
 ##  2.3 Activity Diagram 
@@ -93,9 +91,9 @@ Priority: Medium.
 
 # 3. USE CASE REALIZATIONS 
 ![Use Case](https://puu.sh/C6uv0/d453c06e8d.png)
-  <br>3.1 Brief Description of Use Case
 
-
+## 3.1 Brief Description of Use Case
+Figure shows the interaction between the actors and basic operations related with the plate recognition system. Admin can execute functions of Upload labeled data, Train model, Approve request, Plate recognition and Test model. After these operations have finished, API user can perform functions of Integrate with API, Send request and Get response. User can also perform functions of Send request, Get response, Add member and Edit member details.
 
 # 4. USER INTERFACE DESIGN 
 ![](https://puu.sh/Ch81g/4c4546daab.png)
