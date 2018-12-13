@@ -1,17 +1,17 @@
-<br>1. INTRODUCTION 
-       <br>1.1 Purpose 
-  <br>1.2 Scope 
+1. INTRODUCTION 
+<br>   1.1 Purpose 
+<br>   1.2 Scope 
   <br>1.3 Glossary 
   <br>1.4 Overview of Document 
   <br>1.5 Motivation 
-<br>2. ARCHITECTURE DESIGN 
+2. ARCHITECTURE DESIGN 
   <br>2.1 License Plate Recognition Using Deep Learning Design Approach 
   <br>2.2 Architecture Design 
   <br>2.3 Activity Diagram 
-  <br>3. USE CASE REALIZATIONS 
-  <br>3.1 Brief Description of Figure 2 
-<br>4. USER INTERFACE DESIGN 
-<br>5. REFERENCES
+3.USE CASE REALIZATIONS 
+  <br>3.1 Brief Description of Use Case
+4. USER INTERFACE DESIGN 
+5. REFERENCES
 
 # 1. INTRODUCTION
 ## 1.1 Purpose 
@@ -45,8 +45,6 @@ Section 4 is Interface Design. In this section, we have shown the user interface
 ## 1.5 Motivation 
 
 Plate recognition systems are widely used in the world to produce common solutions in the field of traffic and security. These common systems bring complexity. Today's technologies are costing plate recognition systems. For example, when we want to install a plate recognition system in a city, the equipment power and equipment need to be used is increasing. This situation increases the cost greatly. At the same time, plate recognition systems, safety and traffic management in terms of accuracy must be high in terms of systems. Because each unreadable plate greatly increases the security risk and traffic complexity. This project started in one of the most important reasons for not being used in deep learning techniques available in Turkey and license plate recognition system is not created a data set consisting of Turkish plates.
-
-
 
 #  2. ARCHITECTURE DESIGN 
 ## 2.1 License Plate Recognition Using Deep Learning Design Approach
@@ -90,11 +88,12 @@ Post Conditions: None.
 
 Priority: Medium.
 
-
-
-## 2.3 Activity Diagram 
+##  2.3 Activity Diagram 
 ![](https://puu.sh/Ch6kJ/ae683273dd.png)
 
+# 3. USE CASE REALIZATIONS 
+![Use Case](https://puu.sh/C6uv0/d453c06e8d.png)
+  <br>3.1 Brief Description of Use Case
 
 
 
