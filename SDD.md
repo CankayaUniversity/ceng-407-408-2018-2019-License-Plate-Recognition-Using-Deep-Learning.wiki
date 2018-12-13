@@ -1,4 +1,3 @@
-
 <br>1. INTRODUCTION 
 <br>1.1 Purpose 
 <br>1.2 Scope 
@@ -12,11 +11,15 @@
 <br>3. USE CASE REALIZATIONS 
 <br>3.1 Brief Description of Figure 2 
 <br>4. USER INTERFACE DESIGN 
-5. REFERENCES
+<br>5. REFERENCES
 
-
-
-
+# 1. INTRODUCTION
+## 1.1 Purpose 
+With the increasing number in vehicles, traffic problem has become a major part in our society.  The traffic problem in the world is getting bigger, complexity rises despite the work on this field. There are several fields regarding to work on traffic problems. With the rise of problems in traffic and today’s technology, solutions come parallel to that. The most important example is that development of smart cities in Europe, dynamic cross roads managements, electronic inspection systems, license plate recognition systems.
+## 1.2 Scope 
+## 1.3 Glossary 
+## 1.4 Overview of Document 
+## 1.5 Motivation 
 
 
 
