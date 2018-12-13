@@ -38,9 +38,9 @@ This license plate recognition system is based on the principle of operation in 
 
 ## 1.4 Overview of Document 
 The remaining chapters and their contents are listed below.
-Section 2 is Architectural Design which describes the project development phase. Also it contains activity diagram of the project.
-Section 3 is Use Case Realization. This section is designed according to use cases in SRS document.
-Section 4 is Interface Design. In this section, we have shown the user interface design.
+<br>Section 2 is Architectural Design which describes the project development phase. Also it contains activity diagram of the project.
+<br>Section 3 is Use Case Realization. This section is designed according to use cases in SRS document.
+<br>Section 4 is Interface Design. In this section, we have shown the user interface design.
 
 ## 1.5 Motivation 
 
