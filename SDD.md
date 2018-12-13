@@ -1,5 +1,5 @@
 <br>1. INTRODUCTION 
-  <br>1.1 Purpose 
+       <br>1.1 Purpose 
   <br>1.2 Scope 
   <br>1.3 Glossary 
   <br>1.4 Overview of Document 
