@@ -35,13 +35,13 @@ This license plate recognition system is based on the principle of operation in 
 <tr><td>PR</td><td>Plate recognition</td></tr>
 <tr><td>OCR</td><td>Optical Character Recognition</td></tr>
 <tr><td>CNN</td><td>Convolutional neural network</td></tr>
-
-
 </table>
 
 ## 1.4 Overview of Document 
+
 ## 1.5 Motivation 
 
+Plate recognition systems are widely used in the world to produce common solutions in the field of traffic and security. These common systems bring complexity. Today's technologies are costing plate recognition systems. For example, when we want to install a plate recognition system in a city, the equipment power and equipment need to be used is increasing. This situation increases the cost greatly. At the same time, plate recognition systems, safety and traffic management in terms of accuracy must be high in terms of systems. Because each unreadable plate greatly increases the security risk and traffic complexity. This project started in one of the most important reasons for not being used in deep learning techniques available in Turkey and license plate recognition system is not created a data set consisting of Turkish plates.
 
 
 
