@@ -1,15 +1,15 @@
 <br>1. INTRODUCTION 
-<br>1.1 Purpose 
-<br>1.2 Scope 
-<br>1.3 Glossary 
-<br>1.4 Overview of Document 
-<br>1.5 Motivation 
+  <br>1.1 Purpose 
+  <br>1.2 Scope 
+  <br>1.3 Glossary 
+  <br>1.4 Overview of Document 
+  <br>1.5 Motivation 
 <br>2. ARCHITECTURE DESIGN 
-<br>2.1 License Plate Recognition Using Deep Learning Design Approach 
-<br>2.2 Architecture Design 
-<br>2.3 Activity Diagram 
-<br>3. USE CASE REALIZATIONS 
-<br>3.1 Brief Description of Figure 2 
+  <br>2.1 License Plate Recognition Using Deep Learning Design Approach 
+  <br>2.2 Architecture Design 
+  <br>2.3 Activity Diagram 
+  <br>3. USE CASE REALIZATIONS 
+  <br>3.1 Brief Description of Figure 2 
 <br>4. USER INTERFACE DESIGN 
 <br>5. REFERENCES
 
