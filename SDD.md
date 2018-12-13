@@ -33,6 +33,10 @@ This license plate recognition system is based on the principle of operation in 
 <tr><td>Data of Character</td><td>Character images</td></tr>
 <tr><td>End User</td><td>Person who receive plate number</td></tr>
 <tr><td>PR</td><td>Plate recognition</td></tr>
+<tr><td>OCR</td><td>Optical Character Recognition</td></tr>
+<tr><td>CNN</td><td>Convolutional neural network</td></tr>
+
+
 </table>
 
 ## 1.4 Overview of Document 
