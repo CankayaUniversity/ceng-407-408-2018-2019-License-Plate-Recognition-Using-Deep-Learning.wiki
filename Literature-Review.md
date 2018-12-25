@@ -13,11 +13,19 @@ Image processing can be clustered into a few groups such as checking for presenc
 
 ## 3.	Optical Character Recognition
 Optical character recognition (OCR) represents the procedure of data changes gathered from images and video records with deep learning techniques. These techniques comprise the combination of the state-of-the-art deep neural systems for both crucial tasks: plate detection, character segmentation and character recognition which are prepared and approved on artificially generated vehicle plates’ dataset [6]. The different frameworks proposed in license plate (LP) detection depends on various properties. These properties utilize basic rules based on deterministic methods such as environment analyze, morphological operations and some kind of measurable analyzes while others settle on learning and grouping frameworks [5]. Context shape technique, contour detection in low light conditions and vehicle image color localization can be good example to these operations and analyzes. The second step in license plate recognition with deep learning methodologies is the character segmentation phase which organizes procedures and techniques have been performed for identify the region character in a license plate image [8]. Character segmentation based on two approaches which are reinforcement learning and hybrid learning. Reinforcement learning approach revealed by behaviorism, which arranges with actions to do for achieving the most efficient way in an environment. State, reward, policy, value and environment might be an element of a reinforcement learning. In the other hand, hybrid approach deals with speed and simplicity for segmenting the character. The last step in license plate recognition is the character recognition phase which is built on breaking down each character to constituent elements like curves and corners. In this phase, the machine will look for matching physical features and actual letters with comparing the collected previous data.
-
-
-
-
-
+License plate recognition algorithm using image processing:
+1.Input video frame converted to gray image format (grayscale).
+2.Enhancing algorithms
+3.Edge Finding (edge detection)
+4.Find location of the palte using well-known algorithms
+5.View the probable locatios found for y axis pixel by pixel in binary sistem
+6.When the algorithm finds consecutive characters, it selects the x axis.
+7.The plate location is found when an array of characters of a certain height and width is found.
+8.In the resulting binary system, the characters in the picture are cut to a certain width.
+9.These characters are entered in the SVM(Support Vector Machine) algorithm
+10.These algorithms are applied and completed until the vehicle enters and exits the image frame.
+11.It is compared with the best string plate designs.
+12.The most accurately accepted plate is written into the video frame and the file name is saved as a photo
 
 
 
