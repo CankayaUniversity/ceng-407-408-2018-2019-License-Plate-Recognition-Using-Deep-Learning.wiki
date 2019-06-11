@@ -21,6 +21,7 @@ Comparison of plate recognition systems using image processing algorithms and us
 * [Final Project Report & User Manuel & Installation Manuel](https://github.com/CankayaUniversity/ceng-407-408-License-Plate-Recognition-Using-Deep-Learning/blob/master/project_report.pdf)
 * [Poster](https://puu.sh/DEAhg/86aec36b5a.png)
 * [Presentation](https://drive.google.com/file/d/1Sy2Fr-lkYpQ_QRV7XfZvZAj3jsvtXKJd/view?usp=sharing)
+* [Demo](https://www.youtube.com/watch?v=YaUnvP357KM&feature=youtu.be)
 
 
 
